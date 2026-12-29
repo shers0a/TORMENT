@@ -42,6 +42,9 @@ std::ostream& operator<<(std::ostream& os, const Boss& boss){
     return os;
 }
 
+std::string Boss::getName() const{
+    return ( this -> name );
+}
 
 //oare?
 bool Boss::isAlive() const{
@@ -92,4 +95,8 @@ void Boss::update(double dt){
     for( auto& attack : attacks ){
         attack.update(dt);
     }
+}
+
+double Boss::damageDealt(double damage) const {
+    return damage;
 }

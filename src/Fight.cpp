@@ -22,7 +22,7 @@ void Fight::update(double dt){
     
         if( remaining_beforeAtt == 0 ){
             if(!player.isInvulnerable()){
-                player.takeDamage(attack -> getDamage());
+                player.takeDamage(boss.damageDealt(attack -> getDamage()));
             } //daca playerul nu e invulnerabil atunci isi ia damage
 
             remaining_vulnerability_window = vulnerability_window;

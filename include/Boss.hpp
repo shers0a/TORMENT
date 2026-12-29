@@ -15,9 +15,13 @@ class Boss{
 
         Boss& operator=(const Boss& other);
 
-        ~Boss();
+        virtual ~Boss();
 
         friend std::ostream& operator<<(std::ostream& os, const Boss& boss);
+        
+        virtual double damageDealt(double damage) const;
+
+        std::string getName() const;
 
         const Attack* chooseAttack();
         void update(double dt);
