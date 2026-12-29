@@ -7,6 +7,7 @@
 #include "Boss.hpp"
 #include "Player.hpp"
 #include "Fight.hpp"
+#include "BossFlegias.hpp"
 
 int main() {
     //damageTaken cu def mai mare decar damage ul nu schimba HP ul
@@ -73,6 +74,22 @@ int main() {
         assert(chosen != nullptr);
 
         assert(chosen->isAvailableInPhase(boss.currentPhase()));
+    }
+    
+    // verifica metodele virtuale daca chiar merg 
+
+    {
+        std::vector<Attack> attacks;
+        attacks.emplace_back("attack1", 10.0, 1.0, 1, 0.5);
+        attacks.emplace_back("attack2", 5.0, 0.5, 2, 0.25);
+        
+        Stats stats(100, 100, 15.0, 20.0, 1);
+        BossFlegias flegias("flegias", attacks, stats, 0.25, 30);
+        
+        const Boss& flegias_but_with_boss = flegias;
+
+        assert(flegias_but_with_boss.damageDealt(10) == 20);
+        assert(flegias_but_with_boss.damageReceived(10) == 20);
     }
     return 0;
 }

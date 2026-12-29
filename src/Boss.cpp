@@ -100,3 +100,7 @@ void Boss::update(double dt){
 double Boss::damageDealt(double damage) const {
     return damage;
 }
+
+double Boss::damageReceived(double damage) const{
+    return damage;
+}

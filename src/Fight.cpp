@@ -62,7 +62,7 @@ bool Fight::playerDodge(){
 
 bool Fight::playerAttack(){
     if(remaining_vulnerability_window > 0){
-        boss.takeDamage(player.getAttackDamage());
+        boss.takeDamage(boss.damageReceived(player.getAttackDamage()));
         
         remaining_vulnerability_window = 0;
 

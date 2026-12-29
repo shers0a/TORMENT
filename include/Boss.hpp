@@ -20,6 +20,7 @@ class Boss{
         friend std::ostream& operator<<(std::ostream& os, const Boss& boss);
         
         virtual double damageDealt(double damage) const;
+        virtual double damageReceived(double damage) const;
 
         std::string getName() const;
 

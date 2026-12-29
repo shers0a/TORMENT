@@ -88,6 +88,7 @@ target_sources(${MAIN_LIBRARY_NAME}
         src/Stats.cpp
         src/Attack.cpp
         src/Boss.cpp
+        src/BossFlegias.cpp
         src/Player.cpp
         src/Fight.cpp
 )
