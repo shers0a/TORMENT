@@ -104,3 +104,11 @@ double Boss::damageDealt(double damage) const {
 double Boss::damageReceived(double damage) const{
     return damage;
 }
+
+void Boss::heal(double hp){
+    stats.increaseHp(hp);
+}
+
+void Boss::onHit(){
+    //nimic ca un boss normal nu face nimic cand da hit
+}

@@ -21,6 +21,7 @@ class Boss{
         
         virtual double damageDealt(double damage) const;
         virtual double damageReceived(double damage) const;
+        virtual void onHit();
 
         std::string getName() const;
 
@@ -29,6 +30,9 @@ class Boss{
         bool isAlive() const; 
         void takeDamage(double x);
         int currentPhase() const;
+    
+    protected:
+        void heal(double hp);
 
     private:
         std::string name;
